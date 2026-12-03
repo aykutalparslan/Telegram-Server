@@ -7,7 +7,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "mediasoup": "3.21.2",
+    "mediasoup": "3.33.0",
     "node-media-server": "2.4.4"
   },
   "scripts": {
